@@ -1,0 +1,73 @@
+body
+{
+ background-color: #f0f0f0;
+ font-family: Arial, sans-serif;
+}
+
+.menu
+{
+text-align: center;
+margin-top: 100px;
+}
+
+.menu a
+{
+display: block;
+background-color: #007bff;
+color: white;
+width: 180px;
+padding: 25px;
+margin: 25px auto;
+border-radius: 10px;
+font-size: 24px;
+}
+
+.formulario
+{
+background-color: white;
+width: 300px;
+margin: 50px auto;
+padding: 20px;
+border-radius: 5px;
+box-shadow: 0 2px 5px #cccccc;
+}
+
+.formulario label
+{
+display: block;
+font-weight: bold;
+margin-top: 10px;
+}
+
+.formulario input
+{
+width: 100%;
+padding: 8px;
+border: 1px solid #cccccc;
+box-sizing: border-box;
+}
+
+.formulario button
+{
+background-color: #007bff;
+color: white;
+padding: 10px 15px;
+border: none;
+border-radius: 3px;
+margin-top: 15px;
+}
+
+.nombres
+{
+text-align: center;
+}
+
+.nombres label
+{
+font-weight: normal;
+}
+
+.nombres p
+{
+front-size: 14px;
+}

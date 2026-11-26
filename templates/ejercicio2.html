@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Nombres</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<div class="formulario nombres">
+
+  <form method="POST">
+
+    <label>Nombre 1:</label>
+    <input type="text" name="nombre1" value="{{ request.form.get('nombre1', '') }}" required>
+
+    <label>Nombre 2:</label>
+    <input type="text" name="nombre2" value="{{ request.form.get('nombre2', '') }}" required>
+
+    <label>Nombre 3:</label>
+    <input type="text" name="nombre3" value="{{ request.form.get('nombre3', '') }}" required>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+
+  {% if nombre_mayor is defined %}
+    <p>El nombre con mayor cantidad de caracteres es : {{ nombre_mayor }}</p>
+    <p>El nombre tiene : {{ cantidad }} caracteres</p>
+  {% endif %}
+
+</div>
+
+</body>
+</html>
